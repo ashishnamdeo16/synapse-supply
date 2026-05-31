@@ -1,0 +1,1 @@
+"""SynapseSupply backend application."""

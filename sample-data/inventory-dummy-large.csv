@@ -1,0 +1,251 @@
+product_name,sku,category,quantity,unit_cost,reorder_point
+Table FUR-12,FUR-0062,Furniture,17,268.47,99
+Sensor ELE-04,ELE-0004,Electronics,83,320.08,86
+Bearing AUT-13,AUT-0238,Automotive,460,429.96,119
+Valve AUT-05,AUT-0230,Automotive,253,489.04,90
+Pad SUP-02,SUP-0102,Supplies,161,21.08,35
+Glass Panel RAW-21,RAW-0196,Raw Materials,506,85.5,65
+Mask SAF-23,SAF-0098,Safety,220,63.6,37
+Harness SAF-18,SAF-0093,Safety,91,81.72,26
+Pad SUP-01,SUP-0101,Supplies,614,20.06,93
+Valve AUT-18,AUT-0243,Automotive,8,271.36,82
+Display ELE-12,ELE-0012,Electronics,10,387.06,113
+Insert PAC-23,PAC-0173,Packaging,258,30.54,47
+Pallet PAC-14,PAC-0164,Packaging,532,4.65,79
+Acid CHE-04,CHE-0129,Chemicals,301,129.66,61
+Glass Panel RAW-06,RAW-0181,Raw Materials,196,106.8,52
+Goggle SAF-14,SAF-0089,Safety,513,67.11,93
+Pin HAR-19,HAR-0044,Hardware,224,21.32,108
+Transmitter ELE-19,ELE-0019,Electronics,399,214.6,65
+Harness SAF-08,SAF-0083,Safety,336,16.53,70
+Cabinet FUR-03,FUR-0053,Furniture,47,764.38,22
+Stool FUR-10,FUR-0060,Furniture,122,285.81,23
+Filter SUP-12,SUP-0112,Supplies,270,33.0,58
+Table FUR-17,FUR-0067,Furniture,181,641.29,35
+Cleaner CHE-07,CHE-0132,Chemicals,14,49.94,26
+Filter AUT-08,AUT-0233,Automotive,767,208.81,102
+Washer HAR-06,HAR-0031,Hardware,182,20.66,118
+Nut HAR-23,HAR-0048,Hardware,286,34.69,111
+Bolt HAR-25,HAR-0050,Hardware,58,24.42,64
+Glass Panel RAW-24,RAW-0199,Raw Materials,102,111.32,51
+Sensor ELE-09,ELE-0009,Electronics,240,438.31,108
+Bolt HAR-18,HAR-0043,Hardware,767,8.59,101
+Glove SAF-04,SAF-0079,Safety,99,44.08,23
+Coating CHE-01,CHE-0126,Chemicals,230,144.95,102
+Pad SUP-13,SUP-0113,Supplies,172,2.67,31
+Clamp HAR-11,HAR-0036,Hardware,2,28.9,30
+Tube PAC-07,PAC-0157,Packaging,406,3.08,103
+Base CHE-08,CHE-0133,Chemicals,480,65.86,87
+Pad SUP-21,SUP-0121,Supplies,27,21.73,100
+Belt AUT-20,AUT-0245,Automotive,787,295.41,108
+Folder SUP-04,SUP-0104,Supplies,201,11.7,50
+Rack FUR-25,FUR-0075,Furniture,874,730.08,117
+Pump AUT-23,AUT-0248,Automotive,111,341.61,24
+Relay ELE-05,ELE-0005,Electronics,190,367.1,43
+Adapter ELE-11,ELE-0011,Electronics,8,34.93,88
+Bubble PAC-05,PAC-0155,Packaging,84,4.68,95
+Aluminum Bar RAW-20,RAW-0195,Raw Materials,96,87.95,24
+Gauge TOO-01,TOO-0201,Tools,1,102.36,18
+Circuit ELE-20,ELE-0020,Electronics,16,339.95,32
+Saw Blade TOO-16,TOO-0216,Tools,114,242.22,26
+Cart FUR-11,FUR-0061,Furniture,630,51.61,84
+Socket TOO-07,TOO-0207,Tools,54,224.62,90
+Rod HAR-01,HAR-0026,Hardware,232,25.12,113
+Base CHE-06,CHE-0131,Chemicals,353,63.44,74
+Steel Sheet RAW-25,RAW-0200,Raw Materials,219,113.7,112
+Mask SAF-19,SAF-0094,Safety,3,8.41,118
+Pump AUT-21,AUT-0246,Automotive,164,549.25,97
+Cabinet FUR-23,FUR-0073,Furniture,140,789.8,45
+Barrier SAF-25,SAF-0100,Safety,677,72.67,100
+Acid CHE-14,CHE-0139,Chemicals,84,108.03,103
+Rubber Sheet RAW-11,RAW-0186,Raw Materials,595,216.99,89
+Goggle SAF-17,SAF-0092,Safety,65,80.67,99
+Wipe SUP-19,SUP-0119,Supplies,68,34.31,43
+Desk FUR-21,FUR-0071,Furniture,15,608.56,60
+Wipe SUP-05,SUP-0105,Supplies,101,7.52,55
+Acid CHE-12,CHE-0137,Chemicals,328,126.78,77
+Base CHE-15,CHE-0140,Chemicals,525,179.42,85
+Solvent CHE-02,CHE-0127,Chemicals,402,71.74,59
+Base CHE-13,CHE-0138,Chemicals,124,58.61,72
+Crate PAC-16,PAC-0166,Packaging,343,21.38,44
+Drill Bit TOO-09,TOO-0209,Tools,233,189.04,45
+Resin CHE-03,CHE-0128,Chemicals,126,92.31,16
+Desk FUR-02,FUR-0052,Furniture,166,538.63,110
+Copper Wire RAW-09,RAW-0184,Raw Materials,542,88.27,113
+Wrench TOO-11,TOO-0211,Tools,142,292.47,87
+Base CHE-09,CHE-0134,Chemicals,13,69.03,56
+Glove SAF-07,SAF-0082,Safety,13,43.45,19
+Belt AUT-11,AUT-0236,Automotive,88,544.05,21
+Relay ELE-03,ELE-0003,Electronics,6,116.21,19
+Rubber Sheet RAW-13,RAW-0188,Raw Materials,232,218.05,63
+Tube PAC-20,PAC-0170,Packaging,228,24.11,59
+Plastic Pellet RAW-23,RAW-0198,Raw Materials,8,62.52,84
+Relay ELE-10,ELE-0010,Electronics,190,284.06,25
+Clamp HAR-21,HAR-0046,Hardware,89,37.81,46
+Box PAC-24,PAC-0174,Packaging,577,15.64,99
+Table FUR-15,FUR-0065,Furniture,136,122.99,79
+Bubble PAC-25,PAC-0175,Packaging,596,22.64,81
+Tube PAC-13,PAC-0163,Packaging,112,25.09,30
+Clamp HAR-24,HAR-0049,Hardware,77,14.2,42
+Sensor ELE-17,ELE-0017,Electronics,210,189.51,44
+Controller ELE-23,ELE-0023,Electronics,87,198.64,95
+Label SUP-18,SUP-0118,Supplies,69,3.77,75
+Shelf FUR-14,FUR-0064,Furniture,814,580.93,106
+Bubble PAC-02,PAC-0152,Packaging,580,31.98,114
+Gauge TOO-05,TOO-0205,Tools,1,288.86,73
+Nut HAR-17,HAR-0042,Hardware,537,35.09,99
+Bolt HAR-13,HAR-0038,Hardware,2,73.1,44
+Bracket HAR-08,HAR-0033,Hardware,176,14.24,31
+Calibrator TOO-04,TOO-0204,Tools,229,83.51,78
+Helmet SAF-24,SAF-0099,Safety,15,56.41,86
+Label SUP-23,SUP-0123,Supplies,437,6.2,114
+Nut HAR-14,HAR-0039,Hardware,62,18.41,80
+Gasket AUT-04,AUT-0229,Automotive,412,523.07,64
+Module ELE-01,ELE-0001,Electronics,54,112.1,18
+Base CHE-24,CHE-0149,Chemicals,136,92.58,29
+Helmet SAF-02,SAF-0077,Safety,58,43.91,75
+Cart FUR-01,FUR-0051,Furniture,13,863.56,34
+Plate HAR-04,HAR-0029,Hardware,80,45.96,34
+Sensor ELE-06,ELE-0006,Electronics,831,198.84,112
+Coating CHE-10,CHE-0135,Chemicals,38,128.6,58
+Harness SAF-11,SAF-0086,Safety,411,62.33,99
+Desk FUR-18,FUR-0068,Furniture,28,628.91,29
+Chair FUR-13,FUR-0063,Furniture,393,283.08,110
+Glove SAF-01,SAF-0076,Safety,67,47.76,35
+Filter SUP-15,SUP-0115,Supplies,83,3.69,32
+Valve AUT-22,AUT-0247,Automotive,325,397.0,69
+Solvent CHE-25,CHE-0150,Chemicals,19,22.65,34
+Folder SUP-20,SUP-0120,Supplies,123,11.88,40
+Solvent CHE-21,CHE-0146,Chemicals,58,117.71,21
+Plate HAR-20,HAR-0045,Hardware,520,15.8,83
+Controller ELE-15,ELE-0015,Electronics,255,216.08,83
+Drill Bit TOO-23,TOO-0223,Tools,461,219.08,73
+Pallet PAC-03,PAC-0153,Packaging,407,20.76,90
+Steel Sheet RAW-04,RAW-0179,Raw Materials,320,248.1,85
+Pin HAR-10,HAR-0035,Hardware,553,76.49,100
+Chair FUR-04,FUR-0054,Furniture,30,386.19,91
+Table FUR-07,FUR-0057,Furniture,38,431.35,65
+Mask SAF-03,SAF-0078,Safety,12,49.62,43
+Folder SUP-25,SUP-0125,Supplies,189,12.06,24
+Plastic Pellet RAW-19,RAW-0194,Raw Materials,73,218.38,16
+Filter SUP-14,SUP-0114,Supplies,122,5.15,90
+Plastic Pellet RAW-07,RAW-0182,Raw Materials,70,40.44,75
+Relay ELE-21,ELE-0021,Electronics,318,448.84,89
+Module ELE-13,ELE-0013,Electronics,46,85.75,63
+Resin CHE-16,CHE-0141,Chemicals,203,60.74,60
+Aluminum Bar RAW-08,RAW-0183,Raw Materials,235,216.69,91
+Aluminum Bar RAW-17,RAW-0192,Raw Materials,212,128.06,78
+Gauge TOO-15,TOO-0215,Tools,713,124.38,115
+Mask SAF-09,SAF-0084,Safety,27,3.2,47
+Bubble PAC-09,PAC-0159,Packaging,373,21.46,48
+Socket TOO-20,TOO-0220,Tools,9,55.35,117
+Plate HAR-16,HAR-0041,Hardware,536,16.39,115
+Mask SAF-13,SAF-0088,Safety,267,82.25,68
+Plug AUT-07,AUT-0232,Automotive,167,473.1,42
+Folder SUP-08,SUP-0108,Supplies,467,26.91,68
+Goggle SAF-22,SAF-0097,Safety,212,94.08,98
+Hose AUT-15,AUT-0240,Automotive,84,478.95,117
+Coating CHE-11,CHE-0136,Chemicals,24,22.73,86
+Saw Blade TOO-14,TOO-0214,Tools,80,211.07,95
+Pallet PAC-12,PAC-0162,Packaging,678,32.4,91
+Gauge TOO-10,TOO-0210,Tools,106,133.91,17
+Socket TOO-18,TOO-0218,Tools,366,267.79,82
+Filter AUT-06,AUT-0231,Automotive,368,35.41,77
+Lubricant CHE-20,CHE-0145,Chemicals,34,29.77,53
+Plate HAR-12,HAR-0037,Hardware,9,60.24,90
+Pallet PAC-11,PAC-0161,Packaging,7,7.48,120
+Module ELE-02,ELE-0002,Electronics,664,52.82,101
+Rubber Sheet RAW-03,RAW-0178,Raw Materials,20,81.13,117
+Valve AUT-09,AUT-0234,Automotive,7,522.87,50
+Glass Panel RAW-14,RAW-0189,Raw Materials,169,214.72,45
+Cabinet FUR-20,FUR-0070,Furniture,39,353.13,70
+Nut HAR-22,HAR-0047,Hardware,164,71.1,21
+Relay ELE-08,ELE-0008,Electronics,120,277.62,27
+Cabinet FUR-19,FUR-0069,Furniture,47,537.22,84
+Bubble PAC-06,PAC-0156,Packaging,82,2.09,37
+Circuit ELE-07,ELE-0007,Electronics,21,59.46,34
+Plastic Pellet RAW-02,RAW-0177,Raw Materials,138,243.42,104
+Box PAC-15,PAC-0165,Packaging,384,10.26,70
+Pallet PAC-08,PAC-0158,Packaging,58,4.35,105
+Bubble PAC-10,PAC-0160,Packaging,28,23.37,69
+Socket TOO-02,TOO-0202,Tools,67,138.91,70
+Bearing AUT-01,AUT-0226,Automotive,59,501.79,97
+Hose AUT-25,AUT-0250,Automotive,298,70.76,73
+Base CHE-22,CHE-0147,Chemicals,179,56.91,28
+Stool FUR-22,FUR-0072,Furniture,535,867.89,114
+Filter AUT-24,AUT-0249,Automotive,20,220.64,31
+Barrier SAF-20,SAF-0095,Safety,172,56.28,93
+Cutter TOO-06,TOO-0206,Tools,136,34.75,51
+Helmet SAF-15,SAF-0090,Safety,27,94.93,53
+Bracket HAR-03,HAR-0028,Hardware,389,71.58,79
+Chair FUR-08,FUR-0058,Furniture,93,886.7,16
+Tape SUP-24,SUP-0124,Supplies,251,18.75,54
+Wrap PAC-19,PAC-0169,Packaging,597,33.98,89
+Calibrator TOO-21,TOO-0221,Tools,512,309.92,101
+Shelf FUR-05,FUR-0055,Furniture,177,399.25,89
+Acid CHE-05,CHE-0130,Chemicals,289,119.88,37
+Base CHE-23,CHE-0148,Chemicals,102,51.43,71
+Bracket HAR-02,HAR-0027,Hardware,33,82.62,73
+Plug AUT-19,AUT-0244,Automotive,547,286.04,80
+Sign SAF-05,SAF-0080,Safety,655,41.74,101
+Box PAC-04,PAC-0154,Packaging,199,33.27,93
+Desk FUR-24,FUR-0074,Furniture,127,706.12,37
+Adapter ELE-14,ELE-0014,Electronics,82,279.97,41
+Plug AUT-17,AUT-0242,Automotive,1,85.44,17
+Tape SUP-09,SUP-0109,Supplies,605,1.76,112
+Rubber Sheet RAW-18,RAW-0193,Raw Materials,287,29.43,57
+Driver TOO-24,TOO-0224,Tools,505,45.37,120
+Harness SAF-16,SAF-0091,Safety,297,62.81,74
+Pump AUT-10,AUT-0235,Automotive,195,358.21,26
+Nut HAR-07,HAR-0032,Hardware,47,83.13,25
+Mailer PAC-22,PAC-0172,Packaging,161,17.01,119
+Mask SAF-10,SAF-0085,Safety,406,110.73,61
+Saw Blade TOO-03,TOO-0203,Tools,24,202.87,36
+Coating CHE-19,CHE-0144,Chemicals,107,47.13,27
+Bubble PAC-01,PAC-0151,Packaging,141,22.01,30
+Circuit ELE-16,ELE-0016,Electronics,325,312.81,96
+Lubricant CHE-18,CHE-0143,Chemicals,30,55.56,39
+Pin HAR-09,HAR-0034,Hardware,149,60.67,42
+Cutter TOO-08,TOO-0208,Tools,24,274.83,53
+Gasket AUT-16,AUT-0241,Automotive,121,144.58,16
+Plastic Pellet RAW-15,RAW-0190,Raw Materials,146,177.78,20
+Plastic Pellet RAW-16,RAW-0191,Raw Materials,474,206.08,64
+Bearing AUT-12,AUT-0237,Automotive,169,128.21,23
+Belt AUT-14,AUT-0239,Automotive,129,543.36,50
+Saw Blade TOO-17,TOO-0217,Tools,34,281.95,40
+Controller ELE-22,ELE-0022,Electronics,133,389.58,80
+Socket TOO-13,TOO-0213,Tools,176,220.75,43
+Module ELE-24,ELE-0024,Electronics,308,245.16,64
+Module ELE-18,ELE-0018,Electronics,208,107.49,42
+Envelope SUP-22,SUP-0122,Supplies,738,27.92,113
+Steel Sheet RAW-01,RAW-0176,Raw Materials,8,232.28,41
+Bracket HAR-15,HAR-0040,Hardware,696,49.08,107
+Mask SAF-21,SAF-0096,Safety,617,49.76,106
+Rack FUR-16,FUR-0066,Furniture,21,696.6,50
+Wrap PAC-21,PAC-0171,Packaging,315,11.51,57
+Hose AUT-02,AUT-0227,Automotive,246,42.12,98
+Wipe SUP-10,SUP-0110,Supplies,272,24.91,53
+Helmet SAF-06,SAF-0081,Safety,100,23.89,29
+Sensor ELE-25,ELE-0025,Electronics,805,399.88,102
+Plastic Pellet RAW-12,RAW-0187,Raw Materials,428,140.22,83
+Filter SUP-07,SUP-0107,Supplies,310,19.59,67
+Folder SUP-03,SUP-0103,Supplies,66,22.58,96
+Filter SUP-17,SUP-0117,Supplies,270,12.47,50
+Cutter TOO-12,TOO-0212,Tools,173,198.98,51
+Sign SAF-12,SAF-0087,Safety,212,67.87,56
+Folder SUP-06,SUP-0106,Supplies,430,10.81,64
+Chair FUR-09,FUR-0059,Furniture,33,156.93,83
+Belt AUT-03,AUT-0228,Automotive,117,69.71,53
+Filter SUP-16,SUP-0116,Supplies,20,16.18,56
+Folder SUP-11,SUP-0111,Supplies,55,22.63,77
+Stool FUR-06,FUR-0056,Furniture,45,310.49,48
+Socket TOO-22,TOO-0222,Tools,34,93.45,26
+Rubber Sheet RAW-10,RAW-0185,Raw Materials,198,182.88,49
+Cleaner CHE-17,CHE-0142,Chemicals,115,28.56,30
+Glass Panel RAW-22,RAW-0197,Raw Materials,412,158.57,83
+Calibrator TOO-25,TOO-0225,Tools,71,113.03,75
+Box PAC-17,PAC-0167,Packaging,392,21.02,112
+Wrap PAC-18,PAC-0168,Packaging,532,32.23,75
+Gauge TOO-19,TOO-0219,Tools,950,102.9,120
+Bolt HAR-05,HAR-0030,Hardware,115,9.73,91
+Steel Sheet RAW-05,RAW-0180,Raw Materials,236,127.1,74

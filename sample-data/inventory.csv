@@ -1,0 +1,11 @@
+product_name,sku,category,quantity,unit_cost,reorder_point
+Widget Pro,WP-001,Electronics,150,24.99,30
+Steel Bolts,SB-002,Hardware,500,0.45,100
+Office Chair,OC-003,Furniture,45,189.99,15
+USB-C Cable,UC-004,Electronics,300,12.50,50
+Safety Gloves,SG-005,Safety,200,8.75,40
+LED Panel,LP-006,Electronics,80,45.00,20
+Packaging Tape,PT-007,Supplies,1000,3.25,200
+Industrial Lubricant,IL-008,Chemicals,60,32.00,15
+Network Switch,NS-009,Electronics,25,129.99,10
+Cleaning Solution,CS-010,Supplies,120,15.50,25
